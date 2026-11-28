@@ -1,0 +1,11 @@
+本词库文本及其改编：Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0，署名—相同方式共享）。
+作者：中文维基词典及中文维基教科书贡献者；新增教学释义与补充注音由 SoDictionary 项目整理。各条来源及贡献历史由正文 sourceRefs 和 SOURCES.txt 提供。
+许可链接：https://creativecommons.org/licenses/by-sa/4.0/
+法律文本：https://creativecommons.org/licenses/by-sa/4.0/legalcode.zh-hans
+允许复制、再分发及改编（含商业用途），须保留署名、许可链接、修改说明，并以相同许可证发布改编的词库文本。不得暗示原作者或维基媒体为本应用背书。
+代码许可与词库文本许可相互独立。索引是上述数据的机械派生内容，随词库按同一许可提供。
+Wiktionary、Wikibooks及其标识是维基媒体基金会商标；本应用与维基媒体没有隶属关系。
+
+OpenCC-js 1.4.0：MIT，https://github.com/nk2028/opencc-js 。现有项目依赖用于繁简文字转换，不产生新释义。
+
+2026-10-02 学生版补充：student-editorial.json 内“项目整理·学生常用义”为本项目独立编写，按 CC BY-SA 4.0 发布，不是王力等商业辞书的原文或授权节录。所列古籍短例为公有领域原文；篇名保留在每义项 notes，sourceRefs 为供核查篇名的维基文库检索链接，并非现代释义的来源归属。其余逐义白名单释义仍归属原维基词典贡献者。

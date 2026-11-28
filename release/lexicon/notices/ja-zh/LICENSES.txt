@@ -1,0 +1,14 @@
+# 许可证与再分发说明
+
+生成词库包含不同许可证来源的衍生数据。再分发时必须同时保留本目录、来源标识与相应署名；CC BY-SA 衍生部分须遵循相同方式共享条款。
+
+- JMdict / JMdict simplified：CC BY-SA 4.0，来源：https://github.com/scriptin/jmdict-simplified
+- open-anki-jlpt-decks：MIT，来源：https://github.com/jamsinclair/open-anki-jlpt-decks
+- yomitan-jlpt-vocab：CC BY-SA 4.0，来源：https://github.com/stephenmk/yomitan-jlpt-vocab
+- WikDict / Wiktionary 衍生翻译：CC BY-SA 3.0 / GFDL，来源：https://www.wikdict.com/
+- Kaikki 中文维基词典结构化数据：CC BY-SA / GFDL，来源：https://kaikki.org/zhwiktionary/日语/
+- ECDICT：MIT，来源：https://github.com/skywind3000/ECDICT
+
+- opencc-js 1.4.0：MIT AND Apache-2.0，仅用于构建阶段繁简转换。
+
+本项目没有复制或打包商业词典正文。中文释义中由 ECDICT 经英文义项匹配得到的内容属于离线枢轴映射，可能存在语义粒度损失。

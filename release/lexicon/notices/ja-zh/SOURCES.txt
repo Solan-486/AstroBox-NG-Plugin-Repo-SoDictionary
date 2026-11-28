@@ -1,0 +1,17 @@
+# 词典数据来源
+
+本词库名称为“JLPT N5～N3 综合覆盖词库 + 高考日语常见补充词汇”，不是 JLPT 官方词表。现行 JLPT 不发布固定完整词汇清单。
+
+| sourceRef | 用途 | 固定版本 | 许可证 |
+| --- | --- | --- | --- |
+| jmdict_eng_3_6_2 | 日文表记、读音、词性、英文义项 | 3.6.2 | CC BY-SA 4.0 |
+| open_anki_jlpt | N5～N3 分级声明；课程标签补充 | 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0 | MIT |
+| stephenmk_jlpt | N5～N3 分级声明与 JMdict ID | b062d4e38c4bdd0950ae1d4ec55f04b176182e03 | CC BY-SA 4.0 |
+| wikdict | 日中释义 | local-snapshot | Wiktionary 衍生：CC BY-SA 3.0 / GFDL |
+| kaikki_zhwiktionary | 中文维基词典中的日语释义 | zhwiktionary-dump-2026-06-01 + targeted-2026-07-06 | CC BY-SA / GFDL |
+| ecdict | JMdict 英文义项到中文的离线辅助映射 | local-snapshot | MIT |
+| project_core_supplement | 必测常用同义词补充 | 1 | CC BY-SA 4.0（JMdict 衍生选择） |
+
+open-anki 与 stephenmk 均部分沿用 Tanos/Waller 系谱，不能视为完全独立的等级权威；构建器保留来源声明和冲突，不把任一来源命名为官方清单。
+
+“高考日语”标签来自 open-anki 中 Genki / Intermediate_Japanese 开放课程标签的工程补充规则，不代表官方高考词表或课程标准逐词授权清单。

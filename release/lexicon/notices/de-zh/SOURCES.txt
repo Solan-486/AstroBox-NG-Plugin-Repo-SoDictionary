@@ -1,0 +1,15 @@
+德汉双向词典
+
+中文释义来自中文维基词典，经Kaikki/Wiktextract结构化抽取、简体转换、择义、合并、按课标及常用度筛选。未复制课标释义。
+https://kaikki.org/zhwiktionary/%E5%BE%B7%E8%AF%AD/kaikki.org-dictionary-%E5%BE%B7%E8%AF%AD.jsonl
+SHA-256: 3fc14b442fe4d919545a18fc78c63aaf43e038e52153e08ae5d2a1998c32469a
+
+https://kaikki.org/zhwiktionary/%E5%BE%B7%E8%AA%9E/kaikki.org-dictionary-%E5%BE%B7%E8%AA%9E.jsonl
+SHA-256: b237228879692334725c006eeed8d8c02b9c0d30bb3e88d65010e45f637a9055
+
+https://download.wikdict.com/dictionaries/sqlite/2_2026-06/de-zh.sqlite3
+SHA-256: 8c1e1a33889c97f87b4b2e33a25762b88a79e5791fdae90c7492669d477dde0e
+
+来源词条网址保留在每条sourceRefs。
+词频仅用于常用排序：https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_50k.txt
+课标PDF仅本地核对，不随应用分发。

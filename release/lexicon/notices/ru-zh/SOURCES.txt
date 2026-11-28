@@ -1,0 +1,15 @@
+俄汉双向词典
+
+中文释义来自中文维基词典，经Kaikki/Wiktextract结构化抽取、简体转换、择义、合并、按课标及常用度筛选。未复制课标释义。
+https://kaikki.org/zhwiktionary/%E4%BF%84%E8%AF%AD/kaikki.org-dictionary-%E4%BF%84%E8%AF%AD.jsonl
+SHA-256: 9100551739b9fb467361689a7efcd91058bfff1ded677b40396512b922f9fa5d
+
+https://kaikki.org/zhwiktionary/%E4%BF%84%E8%AA%9E/kaikki.org-dictionary-%E4%BF%84%E8%AA%9E.jsonl
+SHA-256: 4fbef5d5c41566662a19faefbfeb2d7a13c14b7a5909ea1eb20126d62138a776
+
+https://download.wikdict.com/dictionaries/sqlite/2_2026-06/ru-zh.sqlite3
+SHA-256: 696a865417fb525904b989d81e4bb5bee456b0994bb26f3044fdc7215d3d07b7
+
+来源词条网址保留在每条sourceRefs。
+词频仅用于常用排序：https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/ru/ru_50k.txt
+课标PDF仅本地核对，不随应用分发。

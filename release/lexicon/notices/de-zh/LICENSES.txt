@@ -1,0 +1,9 @@
+词库正文与派生数据：CC BY-SA 4.0；原维基词典亦提供GFDL。
+署名：中文维基词典贡献者、Kaikki/Wiktextract（Tatu Ylönen等）。
+https://creativecommons.org/licenses/by-sa/4.0/legalcode.zh-hans
+https://zh.wiktionary.org/wiki/Wiktionary:版权
+
+常用排序数据：FrequencyWords，Hermit Dave，CC BY-SA 4.0。
+https://github.com/hermitdave/FrequencyWords
+
+字体：Noto Sans，SIL OFL 1.1。完整字体许可见fonts/OFL.txt。

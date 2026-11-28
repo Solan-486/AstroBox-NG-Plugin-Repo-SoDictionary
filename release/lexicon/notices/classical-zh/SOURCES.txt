@@ -1,0 +1,29 @@
+古文—现代汉语词库数据来源
+
+主体：中文维基词典贡献者，CC BY-SA 4.0。
+https://zh.wiktionary.org/
+通过 Tatu Ylonen / Kaikki.org / Wiktextract 提取的中文维基词典 2026-09-01 快照获取。
+https://kaikki.org/zhwiktionary/rawdata.html
+原始压缩数据 SHA-256：b8355b7b7732843de0a984f6c41a112144b37b7f9bc2dfeb5b8fb2a8aec2c9a6
+每个词条 sourceRefs 提供原始页面链接；页面历史提供贡献者姓名。保留本说明及词条 sourceRefs 即可定位来源。
+
+补充：中文维基教科书贡献者，CC BY-SA 4.0。
+《文言/虛詞》修订 184108：https://zh.wikibooks.org/w/index.php?oldid=184108
+《文言/實詞》修订 172167：https://zh.wikibooks.org/w/index.php?oldid=172167
+《曹刿论战》修订 141903：https://zh.wikibooks.org/w/index.php?oldid=141903
+最后一项只使用“既，已经”的字注，不收录其整篇释文。
+
+修改说明：按来源的古籍/文言书证及古语、书面语标签筛选义项；用 OpenCC 转写简体；保留原词头为检索表记；移除维基标记；合并同词头义项；每义项至多保留一条例句；提取来源明确列出的现代汉语等价词用于反向索引。固定快照义项未翻译或改写。另增加明确标为“项目整理·学生常用义”的独立教学补充，见下段。
+
+范围限制：书面语标签不意味着每一义项都已考证到先秦；维基来源也不是完整的专业古汉语大词典。仍不承诺任何教材或商业辞书的完整覆盖。实际筛选规则、SHA-256、稳定ID注册表和完整原始选中记录在项目 data/raw/classical 及 tools/dictionary-builder/src/classical-sources.js 中提供。
+
+学生版 2026-10-02：
+1. student-reviewed-senses.json 按来源词头及完整原始 glosses 精确匹配，补入漏标的基础阅读义与古今共有义，不放行同字现代专义。规则清单 SHA-256 在 source-lock.json 中。
+2. student-editorial.json 是 SoDictionary 项目独立整理的常用古义、古今异义及通假义；释义、普通话注音按 CC BY-SA 4.0 发布，古籍例句逐义记载篇名。该文件 SHA-256 在 reports/classical-dictionary-build.json 中。
+3. student-source-pinyin.json 仅保存固定快照的标准普通话注音补集，无现代释义；其 hash 在 source-lock.json 中。来源缺读音的核心字另由 student-editorial.json supplementalReadings 明确补注。
+4. 编纂方向参考商务印书馆《古汉语常用字字典》第4版出版说明、第6版读者定位，以及教育部古诗文阅读要求；这些页面未授权商业辞书释义，本词库没有复制其正文。
+https://www.cp.com.cn/book/7-100-04285-2_35.html
+https://www.cp.com.cn/book/10aaf638-1.html
+https://www.moe.gov.cn/jyb_xwfb/s271/201801/t20180116_324661.html
+
+教材校订说明：固定维基教科书原始JSON及hash保持不变；解析后移除“不明”“需要译义”等占位义和已证实错配的例句，修正则/若译义抽取、其反身指称、所被动公式及若干篇名/漏字。需要换例的以、乃采用公有领域原文并保留篇名。校订不代表原页面贡献者认可本项目。
